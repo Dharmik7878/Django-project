@@ -1,0 +1,16 @@
+{% extends 'layout.html' %}
+
+{% block cricket %}
+
+<h2>Logged out</h2>
+
+<form action="" method="post">
+    {% csrf_token %}
+    {{form.as_p}}
+    <button class="btn btn-primary">Register</button>
+</form>
+
+<p>You have been logged out<a href="{% url 'login' %}">Login here</a></p>
+<a href="{% url 'tweet_list' %}">Go back</a>
+
+{% endblock %}
